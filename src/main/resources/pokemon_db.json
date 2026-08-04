@@ -768,7 +768,7 @@
     "name": "Nidoran♀",
     "rarity": "COMMON",
     "baseCatchRate": 0.645,
-    "spritePath": "/Nidoran♀",
+    "spritePath": "/Nidoranf",
     "evolutions": [
       {
         "type": "Level",
@@ -853,7 +853,7 @@
     "name": "Nidoran♂",
     "rarity": "COMMON",
     "baseCatchRate": 0.645,
-    "spritePath": "/Nidoran♂",
+    "spritePath": "/Nidoranm",
     "evolutions": [
       {
         "type": "Level",
@@ -18059,7 +18059,7 @@
     "name": "Flabébé",
     "rarity": "COMMON",
     "baseCatchRate": 0.618,
-    "spritePath": "/Flabébé",
+    "spritePath": "/Flabebe",
     "evolutions": [
       {
         "type": "Level",
@@ -21125,7 +21125,7 @@
     "name": "Tapu Koko",
     "rarity": "LEGENDARY",
     "baseCatchRate": 0.008,
-    "spritePath": "/Tapu Koko",
+    "spritePath": "/TapuKoko",
     "evolutions": [],
     "types": [
       "Electric",
@@ -21149,7 +21149,7 @@
     "name": "Tapu Lele",
     "rarity": "LEGENDARY",
     "baseCatchRate": 0.008,
-    "spritePath": "/Tapu Lele",
+    "spritePath": "/TapuLele",
     "evolutions": [],
     "types": [
       "Psychic",
@@ -21173,7 +21173,7 @@
     "name": "Tapu Bulu",
     "rarity": "LEGENDARY",
     "baseCatchRate": 0.008,
-    "spritePath": "/Tapu Bulu",
+    "spritePath": "/TapuBulu",
     "evolutions": [],
     "types": [
       "Grass",
@@ -21197,7 +21197,7 @@
     "name": "Tapu Fini",
     "rarity": "LEGENDARY",
     "baseCatchRate": 0.008,
-    "spritePath": "/Tapu Fini",
+    "spritePath": "/TapuFini",
     "evolutions": [],
     "types": [
       "Water",
@@ -23244,7 +23244,7 @@
     "name": "Mr. Rime",
     "rarity": "EVOLUTION",
     "baseCatchRate": 0.124,
-    "spritePath": "/Mr. Rime",
+    "spritePath": "/MrRime",
     "evolutions": [],
     "types": [
       "Ice",
