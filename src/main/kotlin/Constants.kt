@@ -1,0 +1,17 @@
+object Constants {
+    const val POKEBALL_KEY = "Ball.Poke"
+    const val GREATBALL_KEY = "Ball.Great"
+    const val ULTRABALL_KEY = "Ball.Ultra"
+    const val TIMERBALL_KEY = "Ball.Timer"
+    const val LUXURYBALL_KEY = "Ball.Luxury"
+    const val MASTERBALL_KEY = "Ball.Master"
+    const val EQUIPPED_BALL_KEY = "Player.EquippedBall"
+    const val BOX_KEY = "PokemonCatcher.Box"
+    const val DEX_KEY = "PokemonCatcher.Dex"
+    const val SHINY_BOX_KEY = "PokemonCatcher.ShinyBox"
+    const val BUDDY_POINTS_KEY = "Player.BuddyQuizPoints"
+    const val BUDDY_FRIENDSHIP_KEY = "Player.BuddyFriendship"
+    const val EGG_PROGRESS_KEY = "Player.EggProgress"
+    const val BUDDY_ID_KEY = "Player.BuddyPokemonId"
+    const val BUDDY_COMMITS_KEY = "Player.BuddyCommits"
+}

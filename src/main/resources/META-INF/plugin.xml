@@ -1,0 +1,76 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
+    <id>com.pokecode.PokeCode</id>
+
+    <!-- Public plugin name should be written in Title Case.
+     Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
+    <name>PokeCode</name>
+
+    <version>1.0.0</version>
+
+    <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
+    <vendor>LoreStatiz</vendor>
+
+    <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
+    <description><![CDATA[
+        <b>Develop side-by-side with your favorite Pokémon!</b><br><br>
+        Turn your IDE into a real adventure. You can catch Pokémon by throwing Poké Balls, which can be bought using Poké-Dollars earned simply by writing code.<br><br>
+        <b>Main Features:</b>
+        <ul>
+            <li><b>Buddy System:</b> Set a Pokémon as your buddy to find hidden items or answer quizzes to increase your friendship bond.</li>
+            <li><b>Evolve through Git:</b> Commit your work to make your Pokémon evolve, just like gaining EXP in the classic video games!</li>
+            <li><b>Shop & Inventory:</b> Manage your wealth, buy different types of Poké Balls, and use evolution stones.</li>
+            <li><b>Collect & Discover:</b> Hatch eggs, revive ancient fossils, and complete your Pokédex.</li>
+            <li><b>Shiny Hunting:</b> Keep your eyes peeled...you might encounter a Shiny Pokémon while coding!</li>
+        </ul><br>
+        <i>Gotta catch 'em all!</i>
+    ]]></description>
+
+    <change-notes><![CDATA[
+    <h2>Features</h2>
+    <ul>
+      <li>Catch Pokémon</li>
+      <li>Evolve Pokémon</li>
+      <li>Set Pokémon as buddy</li>
+      <li>Buy Balls</li>
+      <li>Hatch Eggs</li>
+      <li>Check Pokédex</li>
+      <li>Collect Items</li>
+      <li>Revive Fossils Items</li>
+      <li>Buy Balls</li>
+      <li>Enable/Disable Pokémon spawns</li>
+    </ul>
+]]></change-notes>
+
+    <!-- Product and plugin compatibility requirements.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+    <depends>com.intellij.modules.json</depends>
+    <depends>com.intellij.java</depends>
+
+    <resource-bundle>messages.MyMessageBundle</resource-bundle>
+
+    <!-- Extensions defined by the plugin.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-extension-points.html -->
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="MyToolWindow" factoryClass="com.pokecode.MyToolWindowFactory"
+                    icon="AllIcons.Toolwindows.ToolWindowPalette"/>
+        <typedHandler implementation="PokeballEarnHandler"/>
+        <statusBarWidgetFactory id="PokemonBackpackWidget" implementation="BackpackWidgetFactory"/>
+        <statusBarWidgetFactory id="PokemonSystemStatusWidget" implementation="SystemStatusWidgetFactory"/>
+        <checkinHandlerFactory implementation="PokemonCheckinHandlerFactory"/>
+    </extensions>
+
+    <actions>
+        <action id="PokeCode.SpawnPokemon"
+                class="SpawnPokemonAction"
+                text="Activate pokemon spawn"
+                description="Activate pokemon spawn">
+
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt P"/>
+        </action>
+    </actions>
+</idea-plugin>
