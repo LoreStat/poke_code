@@ -43,6 +43,16 @@
       <li>Buy Balls</li>
       <li>Enable/Disable Pokémon spawns</li>
     </ul>
+    <h2>Version 1.0.1</h2>
+    <ul>
+      <li>Fix notifications not visible on Linux OS</li>
+      <li>Fix certain Pokémon icons</li>
+      <li>Add plugin icon</li>
+    </ul>
+    <h2>Version 1.0.2</h2>
+    <ul>
+      <li>Updated the description to understand how to you plugin</li>
+    </ul>
 ]]></change-notes>
 
     <!-- Product and plugin compatibility requirements.
