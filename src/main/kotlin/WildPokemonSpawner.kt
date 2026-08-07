@@ -8,6 +8,8 @@ import Constants.POKEBALL_KEY
 import Constants.SHINY_BOX_KEY
 import Constants.TIMERBALL_KEY
 import Constants.ULTRABALL_KEY
+import com.intellij.notification.NotificationGroupManager
+import com.intellij.notification.NotificationType
 import com.intellij.openapi.fileEditor.FileEditorManager
 import com.intellij.openapi.project.ProjectManager
 import com.intellij.openapi.ui.Messages
@@ -89,6 +91,9 @@ object WildPokemonSpawner {
         val currentPokemon = PokemonDatabase.getRandomPokemonToSpawn()
         val isShiny = (1..512).random() == 1
         println("Wild ${currentPokemon.name} appeared!")
+
+        NotificationService.sendNotification("PokemonSpawns", "Wild Pokémon appeared!",
+            "A wild Pokémon has spawned! Open the IDE to catch it!", project)
 
         val pokemonSprite = JLabel();
         val lastPathPart = if (isShiny) "-shiny.png" else ".png"

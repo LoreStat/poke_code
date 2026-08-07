@@ -7,7 +7,7 @@
      Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
     <name>PokeCode</name>
 
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
     <vendor>LoreStatiz</vendor>
@@ -60,6 +60,7 @@
         <statusBarWidgetFactory id="PokemonBackpackWidget" implementation="BackpackWidgetFactory"/>
         <statusBarWidgetFactory id="PokemonSystemStatusWidget" implementation="SystemStatusWidgetFactory"/>
         <checkinHandlerFactory implementation="PokemonCheckinHandlerFactory"/>
+        <notificationGroup id="PokemonSpawns" displayType="BALLOON"/>
     </extensions>
 
     <actions>

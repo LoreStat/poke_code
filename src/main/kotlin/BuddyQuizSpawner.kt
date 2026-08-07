@@ -3,6 +3,8 @@ import Constants.BUDDY_POINTS_KEY
 import Constants.DEX_KEY
 import Constants.SHINY_BOX_KEY
 import com.intellij.ide.util.PropertiesComponent
+import com.intellij.notification.NotificationGroupManager
+import com.intellij.notification.NotificationType
 import com.intellij.openapi.fileEditor.FileEditorManager
 import com.intellij.openapi.project.ProjectManager
 import com.intellij.openapi.ui.Messages
@@ -92,6 +94,9 @@ object BuddyQuizSpawner {
             BorderFactory.createEmptyBorder(10, 10, 10, 10)
         )
         quizPanel.background = Color(60, 63, 65)
+
+        NotificationService.sendNotification("PokemonSpawns", "Buddy Pokémon appeared!",
+            "Your buddy appeared to ask you something!", project)
 
         val questionLabel = JLabel("<html><b>${buddyData.name} asks:</b><br>${quiz.questionText}</html>")
         quizPanel.add(questionLabel, BorderLayout.NORTH)
