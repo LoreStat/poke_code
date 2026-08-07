@@ -7,7 +7,7 @@
      Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
     <name>PokeCode</name>
 
-    <version>1.0.1</version>
+    <version>1.0.2</version>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
     <vendor>LoreStatiz</vendor>
@@ -16,7 +16,8 @@
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description><![CDATA[
         <b>Develop side-by-side with your favorite Pokémon!</b><br><br>
-        Turn your IDE into a real adventure. You can catch Pokémon by throwing Poké Balls, which can be bought using Poké-Dollars earned simply by writing code.<br><br>
+        Turn your IDE into a real adventure. You can catch Pokémon by throwing Poké Balls, which can be bought using Poké-Dollars earned simply by writing code.<br>
+        Activate the system by using the icon or the Tools menu action, and explore your adventure data using the bag icon. A Pokémon will spawn at a random minute every hour!<br><br>
         <b>Main Features:</b>
         <ul>
             <li><b>Buddy System:</b> Set a Pokémon as your buddy to find hidden items or answer quizzes to increase your friendship bond.</li>
